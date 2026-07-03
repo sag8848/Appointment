@@ -1,29 +1,17 @@
-import Hero from "../components/Hero";
-import WhyChooseUs from "../components/WhyChooseUs";
-import Footer from "../components/Footer";
-import About from "@/components/About";
-import Services from "@/components/Services";
-import Doctors from "@/components/Doctors";
-import Blogs from "@/components/Blogs";
-import Testimonials from "@/components/Testimonials";
-import { Contact } from "lucide-react";
-import Header from "@/components/Header";
+import Doctors from '../components/Doctors';
+import Banner from '../components/Banner';
+import ChooseUs from '../pages/ChooseUs';
+import AboutMakaluEverest from '../components/AboutMakaluEverest';
 
 const Home = () => {
   return (
     <>
-      <Header />
-      <Hero />
-      <WhyChooseUs />
-      <About />
-      <Services />
-      <Doctors />
-      <Blogs />
-      <Testimonials />
-      <Contact />
-      <Footer />
+     <Banner />
+     <ChooseUs />
+     <AboutMakaluEverest />
+    <Doctors />
     </>
-  );
-};
+  )
+}
 
-export default Home;
+export default Home

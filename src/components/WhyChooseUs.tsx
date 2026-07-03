@@ -1,4 +1,3 @@
-import React from "react";
 import {ShieldCheck, Stethoscope, HeartPulse, Clock3,} from "lucide-react";
 
 const WhyChooseUs = () => {
