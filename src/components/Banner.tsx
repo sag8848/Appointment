@@ -1,6 +1,8 @@
 import BannerImage from '../assets/Banner.png'
-
+import { useNavigate } from 'react-router-dom'
+import services from "../pages/Services"
 const Banner = () => {
+  const navigate = useNavigate();
   return (
     
     <div className="min-h-screen bg-no-repeat bg-right bg-contain flex flex-col items-start justify-center gap-7  pl-9 pt-[140px]"
@@ -15,7 +17,7 @@ const Banner = () => {
              Experience world-class care from professionals who put your well-being <br/>first.
            </p>
            
-           <button className='ml-5 bg-[#0E5A8F] text-white px-6 py-3 rounded-md hover:bg-[#0E9FAF] transition duration-300'>
+           <button onClick={() => navigate(`/services`)} className='ml-5 bg-[#0E5A8F] text-white px-6 py-3 rounded-md hover:bg-[#0E9FAF] transition duration-300'>
              Explore Services
            </button>
         

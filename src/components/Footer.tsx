@@ -156,7 +156,9 @@ const Footer = () => {
           </p>
 
           <p className="mt-2">
-            Designed and developed by <span className="font-bold">Youth IT</span>
+            Designed and developed by <span className="font-bold">
+             <Link to="https://hamroyouthit.com/">Youth IT</Link> 
+              </span>
           </p>
 
         </div>
