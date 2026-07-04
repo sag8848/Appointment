@@ -7,6 +7,7 @@ import Contact from '../pages/Contact';
 import Blog from '../pages/Blog';
 import AppointmentDoctors from '../components/AppointmentDoctors';
 import PageNotFound from '../pages/PageNotFound';
+import AppointmentForm from '../components/AppointmentForm';
 import { Routes, Route } from 'react-router-dom';
 
 const AppRoutes = () => {
@@ -20,6 +21,7 @@ const AppRoutes = () => {
         <Route path="contact" element={<Contact />} />
         <Route path="blog" element={<Blog />} />
         <Route path="appointment" element={<AppointmentDoctors />} />
+        <Route path="appointment/:id" element={<AppointmentForm />} />
         <Route path="*" element={<PageNotFound />} />
       </Route>
     </Routes>

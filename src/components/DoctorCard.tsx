@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { FaUserMd, FaCalendarAlt } from "react-icons/fa";
+import {useNavigate} from "react-router-dom";
 
 type DoctorProps = {
+  id: number;
   image: string;
   name: string;
   department: string;
@@ -12,6 +14,7 @@ type DoctorProps = {
 };
 
 const DoctorCard = ({
+  id,
   image,
   name,
   department,
@@ -22,6 +25,7 @@ const DoctorCard = ({
 }: DoctorProps) => {
   const [showMore, setShowMore] = useState(false);
 
+  const navigate = useNavigate();
   
   return (
     <div className="bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 p-8 text-center">
@@ -75,6 +79,7 @@ const DoctorCard = ({
 
       {/* Button */}
       <button
+        onClick={() => navigate(`/appointment/${id}`)}
         className="w-full mt-4 bg-[#135D8C] text-white py-4 rounded-xl font-semibold cursor-pointer transition-all duration-300 hover:bg-[#2F55D4] hover:shadow-xl hover:-translate-y-1 active:scale-95"
       >
         Book Appointment

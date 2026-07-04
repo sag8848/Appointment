@@ -1,3 +1,4 @@
+
 const doctors = [
   {
     name: "Dr. Rajesh Sharma",
@@ -14,6 +15,7 @@ const doctors = [
 ];
 
 const Doctors = () => {
+
   return (
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-6">
