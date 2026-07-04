@@ -1,6 +1,6 @@
 import MainLayout from '../layouts/MainLayout';
 import Home from '../pages/Home';
-import Aboutus from '../pages/AboutUs';
+import About from '../pages/AboutUs';
 import Department from '../pages/Department';
 import Services from '../pages/Services';
 import Contact from '../pages/Contact';
@@ -15,7 +15,7 @@ const AppRoutes = () => {
     <Routes>
       <Route path="/" element={<MainLayout />}>
         <Route index element={<Home />} />
-        <Route path="about" element={<Aboutus />} />
+        <Route path="about" element={<About />} />
         <Route path="departments" element={<Department />} />
         <Route path="services" element={<Services />} />
         <Route path="contact" element={<Contact />} />

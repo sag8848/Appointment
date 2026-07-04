@@ -1,4 +1,5 @@
 import logo from "../assets/logo.png";
+import { Link } from "react-router-dom";
 import {
   FaChevronRight,
   FaEnvelope,
@@ -37,32 +38,42 @@ const Footer = () => {
           </h2>
 
           <ul className="space-y-5">
+            <li>
 
-            <li className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
+            <Link to="/" className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
               <FaChevronRight />
-              Home
-            </li>
+             Home 
+            </Link>
 
-            <li className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
+          </li>
+            
+          <li>
+            <Link to ="/about" className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
               <FaChevronRight />
               About Us
-            </li>
+            </Link>
+          </li>
 
-            <li className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
+          <li>
+            <Link to ="/services" className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
               <FaChevronRight />
               Services
-            </li>
+            </Link>
+          </li>
 
-            <li className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
+          <li>
+            <Link to ="/Contact" className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
               <FaChevronRight />
               Contact Us
-            </li>
+            </Link>
+          </li>
 
-            <li className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
+          <li>
+            <Link to ="blog" className="flex items-center gap-3 hover:translate-x-2 duration-300 cursor-pointer">
               <FaChevronRight />
               Blogs
-            </li>
-
+            </Link>
+          </li>
           </ul>
         </div>
 

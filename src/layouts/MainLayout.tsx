@@ -9,9 +9,8 @@ const MainLayout = () => {
       <Navbar />
       <main>
         <Outlet />
-        <Footer />
       </main>
-      
+      <Footer />
     </div>
   )
 }

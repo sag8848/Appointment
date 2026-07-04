@@ -1,7 +1,7 @@
-const Aboutus = () => {
+const About = () => {
   return (
     <div>Welcome to About us Page</div>
   )
 }
 
-export default Aboutus;
+export default About;
