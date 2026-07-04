@@ -28,7 +28,8 @@ const DoctorCard = ({
   const navigate = useNavigate();
   
   return (
-    <div className="bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 p-8 text-center">
+    <div className="bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 p-8 text-center hover:-translate-y-3 
+    hover:z-10 hover:shadow-[0_20px_50px_rgba(19,93,140,0.35)">
 
       {/* Doctor Image */}
       <img
