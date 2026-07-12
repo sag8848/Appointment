@@ -1,6 +1,11 @@
 import { FaSearch } from "react-icons/fa";
 
-const SearchBar = () => {
+type SearchBarProps = {
+  value: string;
+  onChange: (value: string) => void;
+};
+
+const SearchBar = ({ value, onChange }: SearchBarProps) => {
   return (
     <div className="relative max-w-4xl mx-auto mt-10">
 
@@ -8,6 +13,8 @@ const SearchBar = () => {
 
       <input
         type="text"
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
         placeholder="Search by doctor name or specialty..."
         className="w-full border-2 border-cyan-500 rounded-2xl py-5 pl-14 outline-none"
       />

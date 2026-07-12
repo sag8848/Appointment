@@ -26,6 +26,25 @@ const AppointmentForm = () => {
     date: "",
   });
 
+  const isValidEmail = (email: string) => {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  };
+
+  const isValidPhone = (phone: string) => {
+    return /^\d{1,10}$/.test(phone);
+  };
+
+  const isValidDate = (date: string) => {
+    if (!date) return false;
+    const selectedDate = new Date(date);
+    selectedDate.setHours(0, 0, 0, 0);
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    return selectedDate >= today;
+  };
+
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
 
@@ -57,30 +76,51 @@ const AppointmentForm = () => {
     if (!formData.fullName.trim()) {
       newErrors.fullName = "Full Name is required";
       isValid = false;
+    } else if (formData.fullName.trim().length > 50) {
+      newErrors.fullName = "Full Name must be 50 characters or less";
+      isValid = false;
     }
 
     if (!formData.email.trim()) {
       newErrors.email = "Email is required";
+      isValid = false;
+    } else if (!isValidEmail(formData.email.trim())) {
+      newErrors.email = "Enter a valid email address";
       isValid = false;
     }
 
     if (!formData.age.trim()) {
       newErrors.age = "Age is required";
       isValid = false;
+    } else {
+      const ageNumber = Number(formData.age);
+      if (Number.isNaN(ageNumber) || ageNumber <= 0 || ageNumber > 120) {
+        newErrors.age = "Enter a valid age between 1 and 120";
+        isValid = false;
+      }
     }
 
     if (!formData.phone.trim()) {
       newErrors.phone = "Phone Number is required";
+      isValid = false;
+    } else if (!isValidPhone(formData.phone.trim())) {
+      newErrors.phone = "Phone Number must be numeric and up to 10 digits";
       isValid = false;
     }
 
     if (!formData.address.trim()) {
       newErrors.address = "Address is required";
       isValid = false;
+    } else if (formData.address.trim().length < 5) {
+      newErrors.address = "Address must be at least 5 characters";
+      isValid = false;
     }
 
     if (!formData.date.trim()) {
       newErrors.date = "Appointment Date is required";
+      isValid = false;
+    } else if (!isValidDate(formData.date.trim())) {
+      newErrors.date = "Appointment date cannot be in the past";
       isValid = false;
     }
 
